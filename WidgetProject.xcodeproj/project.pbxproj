@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CCA854D52E5A8A3E00C6183E /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CCA854D42E5A8A3E00C6183E /* WidgetKit.framework */; };
+		CCA854D72E5A8A3E00C6183E /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CCA854D62E5A8A3E00C6183E /* SwiftUI.framework */; };
+		CCA854E82E5A8A3F00C6183E /* IronWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CCA854D22E5A8A3E00C6183E /* IronWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		CCA854B22E5A89FF00C6183E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +27,47 @@
 			remoteGlobalIDString = CCA854A22E5A89FE00C6183E;
 			remoteInfo = WidgetProject;
 		};
+		CCA854E62E5A8A3F00C6183E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CCA8549B2E5A89FE00C6183E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCA854D12E5A8A3E00C6183E;
+			remoteInfo = IronWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CCA854ED2E5A8A3F00C6183E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CCA854E82E5A8A3F00C6183E /* IronWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		CCA854A32E5A89FE00C6183E /* WidgetProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WidgetProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CCA854B12E5A89FF00C6183E /* WidgetProjectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WidgetProjectTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CCA854BB2E5A89FF00C6183E /* WidgetProjectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WidgetProjectUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCA854D22E5A8A3E00C6183E /* IronWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = IronWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCA854D42E5A8A3E00C6183E /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		CCA854D62E5A8A3E00C6183E /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CCA854E92E5A8A3F00C6183E /* Exceptions for "IronWidget" folder in "IronWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CCA854D12E5A8A3E00C6183E /* IronWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CCA854A52E5A89FE00C6183E /* WidgetProject */ = {
@@ -43,6 +83,14 @@
 		CCA854BE2E5A89FF00C6183E /* WidgetProjectUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = WidgetProjectUITests;
+			sourceTree = "<group>";
+		};
+		CCA854D82E5A8A3E00C6183E /* IronWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CCA854E92E5A8A3F00C6183E /* Exceptions for "IronWidget" folder in "IronWidgetExtension" target */,
+			);
+			path = IronWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +117,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CCA854CF2E5A8A3E00C6183E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CCA854D72E5A8A3E00C6183E /* SwiftUI.framework in Frameworks */,
+				CCA854D52E5A8A3E00C6183E /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +135,8 @@
 				CCA854A52E5A89FE00C6183E /* WidgetProject */,
 				CCA854B42E5A89FF00C6183E /* WidgetProjectTests */,
 				CCA854BE2E5A89FF00C6183E /* WidgetProjectUITests */,
+				CCA854D82E5A8A3E00C6183E /* IronWidget */,
+				CCA854D32E5A8A3E00C6183E /* Frameworks */,
 				CCA854A42E5A89FE00C6183E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +147,18 @@
 				CCA854A32E5A89FE00C6183E /* WidgetProject.app */,
 				CCA854B12E5A89FF00C6183E /* WidgetProjectTests.xctest */,
 				CCA854BB2E5A89FF00C6183E /* WidgetProjectUITests.xctest */,
+				CCA854D22E5A8A3E00C6183E /* IronWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CCA854D32E5A8A3E00C6183E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CCA854D42E5A8A3E00C6183E /* WidgetKit.framework */,
+				CCA854D62E5A8A3E00C6183E /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +171,12 @@
 				CCA8549F2E5A89FE00C6183E /* Sources */,
 				CCA854A02E5A89FE00C6183E /* Frameworks */,
 				CCA854A12E5A89FE00C6183E /* Resources */,
+				CCA854ED2E5A8A3F00C6183E /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				CCA854E72E5A8A3F00C6183E /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				CCA854A52E5A89FE00C6183E /* WidgetProject */,
@@ -163,6 +234,28 @@
 			productReference = CCA854BB2E5A89FF00C6183E /* WidgetProjectUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		CCA854D12E5A8A3E00C6183E /* IronWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCA854EA2E5A8A3F00C6183E /* Build configuration list for PBXNativeTarget "IronWidgetExtension" */;
+			buildPhases = (
+				CCA854CE2E5A8A3E00C6183E /* Sources */,
+				CCA854CF2E5A8A3E00C6183E /* Frameworks */,
+				CCA854D02E5A8A3E00C6183E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CCA854D82E5A8A3E00C6183E /* IronWidget */,
+			);
+			name = IronWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = IronWidgetExtension;
+			productReference = CCA854D22E5A8A3E00C6183E /* IronWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +277,9 @@
 						CreatedOnToolsVersion = 16.3;
 						TestTargetID = CCA854A22E5A89FE00C6183E;
 					};
+					CCA854D12E5A8A3E00C6183E = {
+						CreatedOnToolsVersion = 16.3;
+					};
 				};
 			};
 			buildConfigurationList = CCA8549E2E5A89FE00C6183E /* Build configuration list for PBXProject "WidgetProject" */;
@@ -203,6 +299,7 @@
 				CCA854A22E5A89FE00C6183E /* WidgetProject */,
 				CCA854B02E5A89FF00C6183E /* WidgetProjectTests */,
 				CCA854BA2E5A89FF00C6183E /* WidgetProjectUITests */,
+				CCA854D12E5A8A3E00C6183E /* IronWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +320,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		CCA854B92E5A89FF00C6183E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCA854D02E5A8A3E00C6183E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +357,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CCA854CE2E5A8A3E00C6183E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +376,11 @@
 			isa = PBXTargetDependency;
 			target = CCA854A22E5A89FE00C6183E /* WidgetProject */;
 			targetProxy = CCA854BC2E5A89FF00C6183E /* PBXContainerItemProxy */;
+		};
+		CCA854E72E5A8A3F00C6183E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CCA854D12E5A8A3E00C6183E /* IronWidgetExtension */;
+			targetProxy = CCA854E62E5A8A3F00C6183E /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -543,6 +659,65 @@
 			};
 			name = Release;
 		};
+		CCA854EB2E5A8A3F00C6183E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4LM4FBM3RS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IronWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IronWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = gus.WidgetProject.IronWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CCA854EC2E5A8A3F00C6183E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4LM4FBM3RS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IronWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IronWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = gus.WidgetProject.IronWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -578,6 +753,15 @@
 			buildConfigurations = (
 				CCA854CC2E5A89FF00C6183E /* Debug */,
 				CCA854CD2E5A89FF00C6183E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCA854EA2E5A8A3F00C6183E /* Build configuration list for PBXNativeTarget "IronWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCA854EB2E5A8A3F00C6183E /* Debug */,
+				CCA854EC2E5A8A3F00C6183E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
